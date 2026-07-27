@@ -1,7 +1,9 @@
 import app from "./app";
+import { env } from "./config/env";
 
-const PORT = 3000;
 
-app.listen(PORT, () => {
-    console.log(`Athena is running on http://localhost:${PORT}`);
+app.listen(env.PORT, () => {
+    console.log(`Athena is running on http://localhost:${env.PORT}`);
+    console.log(`Open ai configured, key ${!!env.OPENAI_API_KEY}`);
 });
+
